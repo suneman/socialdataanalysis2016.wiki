@@ -1,9 +1,9 @@
 # Intro
 
-Welcome to the socialdataanalysis2015 wiki! This is the main page - this is where you access the weekly exercises, assignments and other types of info about the course.
+Welcome to the socialdataanalysis2016 wiki! This is the main page - this is where you access the weekly exercises, assignments and other types of info about the course.
 
 ## Exercises
-* [Week 1](https://github.com/suneman/socialdataanalysis2015/blob/master/lectures/Week1.ipynb)
+* [Week 1](https://github.com/suneman/socialdataanalysis2016/blob/master/lectures/Week1.ipynb). You can also view a more beautifully rendered version [**here**](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2016/blob/master/lectures/Week1.ipynb)
 
 ## Assignments
 More to come
