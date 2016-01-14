@@ -14,8 +14,11 @@ Welcome to the socialdataanalysis2016 wiki! This is the main page - this is wher
 * [Week 5]().
   - Reading: *Data Science from Scratch* Chapter 17,19
 * [Week 6]().
+  - Reading: *Interactive Data Visualization* Chapter 1-5
 * [Week 7]().
+  - Reading: *Interactive Data Visualization* Chapter 6-8
 * [Week 8]().
+  - Reading: *Interactive Data Visualization* Chapter 9-12
 
 ## Assignments
 More to come
