@@ -22,9 +22,3 @@ The class is taught flipped classroom style, where the the lecture and homework 
   - Reading: *Interactive Data Visualization* Chapter 6-8
 * [Week 8]().
   - Reading: *Interactive Data Visualization* Chapter 9-12
-
-## Assignments
-More to come
-
-## Admin
-All of the stuff about the course, the *course overview* is particularly important, but you can also find inspiration in the list of books, etc.
