@@ -1,0 +1,1 @@
+Information about assignments and the final project will be made available here
