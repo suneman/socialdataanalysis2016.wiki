@@ -66,7 +66,7 @@ Here are some examples of films. Note that the previous couple of years, [this c
 * Watch example 1 [here](https://dtu.coursera.org/02805-001/lecture/43).
 * Check out example 2 [here](https://dtu.coursera.org/02805-001/lecture/45).
 
-### Overview
+### Project Assignment B
 
 The deliverables for the Final project will be
 
@@ -85,7 +85,7 @@ For hosting, we recommend using your DTU web-space or a free online service.
 
 Again: getting your code to run remotely is _not_ required (although nice) - the important thing is to show off your work, so a simple, static html page with visualizations & simple explanations is just fine.
 
-#### Report
+### Report
 
 The report will be two pages, otherwise following the same format as assignments. **It must contain four sections** with the following headings & content
 
