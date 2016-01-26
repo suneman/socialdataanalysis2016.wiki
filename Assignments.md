@@ -1,7 +1,7 @@
 This page contains information about the assignments and final project. 
 ## Assignment 1 & 2
 
-Assignments 1 and 2 will be written reports, summarizing the work contained in exercises preceding it. If you show up to class and solve the exercises, these assignments should be straight forward to solve.
+The lectures in this class run over 8 weeks. Each week, we will post a number of **exercises**. After a set of lectures, we will post an **assignment**. The assignment is a subset of the _exercises_. This means that, _if you solve the exercises each week, the assignments will be easy_. Since Assignments 1 and 2 will be written reports (IPython notebooks), summarizing the work contained in exercises preceding it. 
 
 * Assignment 1 will be posted during lecture 5\. (**_see details regarding Formalia below_**) 
 * Assignment 2 will be posted during lecture 8\.
