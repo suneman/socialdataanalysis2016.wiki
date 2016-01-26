@@ -13,7 +13,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 * [Week 3]().
   - Reading: *Data Science from Scratch* Chapter 9-12
 * [Week 4]().
-  - Reading: *Data Science from Scratch* Chapter 13-16
+  - Reading: *Data Science from Scratch* Chapter 14-16
 * [Week 5]().
   - Reading: *Data Science from Scratch* Chapter 17,19
 * [Week 6]().
