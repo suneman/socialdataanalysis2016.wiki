@@ -1,7 +1,42 @@
-Information about assignments and the final project will be made available here
+This page contains information about the assignments and final project. 
+## Assignment 1 & 2
 
+Assignments 1 and 2 will be written reports, summarizing the work contained in exercises preceding it. If you show up to class and solve the exercises, these assignments should be straight forward to solve.
 
-#### Project Assignments Overview
+* Assignment 1 will be posted during lecture 5\. (**_see details regarding Formalia below_**) 
+* Assignment 2 will be posted during lecture 8\.
+
+### Groups
+
+* Assignments should be handed in in groups.
+* Groups should have 3 members.
+* It's preferred that you can work in the same groups throughout the semester.
+* All group members should be familiar with every aspect of the assignment. That means, that you can split up the writing, etc, but everyone in the group should be able to solve every exercise. If there's an exercise that you can't solve, talk to your fellow group members, the professor, or one of the TAs about how it's done ... otherwise, you will be missing out.
+* It is possible to have fewer than 3 group members, but we judge all reports the same, so being 3 in a group decreases the amount of writing you have to do.
+
+### Formalia regarding assignment 1-2
+
+_We will be grading your .ipynb file, it should be uploaded via [http://peergrade.io/](http://peergrade.io/)_
+
+* For the delivery:
+
+> give the file any name, e.g. `Assignment1.ipynb`
+> 
+> **make sure that your code runs and renders all images, prints, etc before you save your file and upload**. We recommend restarting the kernel under 'Kernel' and then clicking Cell --\> Run all before uploading. 
+> 
+> double check that your file renders correctly once you've uploaded it to [http://peergrade.io/](http://peergrade.io/) (you will be able to do this as part of the upload procedure). Remember that you'll be annoyed to get bad evaluations because no-one could see your plots.
+> 
+
+* To help us navigate the Notebook, it's a good idea to repeat the question you're answering.
+* Try to control the length of your notebook. While grading, we look at how you prioritize material and express yourself clearly and succinctly.
+* Read the text carefully - make sure you understand the question. And make sure that you answer all sub-questions, etc. (It's easy to miss something, so be thorough).
+* Do not make one single program to solve all exercises. Split your code according to the questions
+* The notebook is designed to contain your code, so _do_ include it. But do keep it short & neat (minimize long outputs, etc)
+* Format your plots properly. Axes must be labeled, make sure there's text explaining the figure, use `%matplotlib inline`, etc.
+* Make sure that you use references when they're needed and follow academic standards.
+* Be precise, write in objective language (avoid: "I think ...", "In my opinon...", etc) - if you make an observation, support it with data.
+
+## Project Assignments Overview
 
 The point of the Project Assignments is to try out the skills you've learned in the course on your own dataset. We've been working on understanding networks and natural language processing, so the idea is to find a dataset to analyze that will let you show off what you can do.
 
@@ -18,7 +53,7 @@ Here are some example datasets that it might be fun to work with
 > Handing in the assignment: Simply upload to [youtube](http://youtube.com/) (the higher the resolution the better) and submit the link to [peergrade](http://peergrade.io/).
 > 
 
-#### Project Assignment A
+### Project Assignment A
 
 The first part of the final project is a 5 minute movie, which explains the central idea behind your final project.
 
@@ -31,18 +66,7 @@ Here are some examples of films. Note that the previous couple of years, [this c
 * Watch example 1 [here](https://dtu.coursera.org/02805-001/lecture/43).
 * Check out example 2 [here](https://dtu.coursera.org/02805-001/lecture/45).
 
-#### Project Assignment A\*
-
-If you don't like movies, you may also do an old fashioned presentation (in the [Ignite Format](http://youtu.be/yGENcskRGRk)). 
-
-The talk should explain the central idea behind your final project (what is it?, why is it interesting?), as well as an outline on the elements you'll need to get to your goal - and the implementation plan.
-
-* The talk must be 20 slides or less.
-* _We will **auto-forward** each slide after 15 seconds_.
-* Slides must be in pdf format. We will not accept slides in PowerPoint or Keynote formats.
-* It is possible to include a lot of material into 5 minutes of presentation, so you'll need to put some effort into developing your idea. We highly recommend practicing the talk before you show up so you're used to the autoforwarding, etc.
-
-#### Overview
+### Overview
 
 The deliverables for the Final project will be
 
@@ -53,7 +77,7 @@ The idea is that you can create much more complex, dynamic and interactive analy
 
 The report tells us about your considerations in creating the page/app, as well as the technical aspects of the theory you used to analyze, understand, and visualize the data.
 
-#### Website/App
+### Website/App
 
 This part of the assignment is quite free. It can be as simple as an oldfashioned static web-page, and as complicated as you want it to be. Let your creativity run wild (but keep in mind that this is not a coding class - we still care mostly about content and analysis). We will give you feedback on your vision as part of Project Assignment A. You do not need to attach any code. Simply deliver a link to the app + the report.
 
