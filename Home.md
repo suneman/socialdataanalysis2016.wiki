@@ -10,7 +10,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
   - Reading: *Data Science from Scratch* Chapter 1-3
 * [Week 2: Foundations](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2016/blob/master/lectures/Week2.ipynb). We'll be doing a lot of data science in this class, so let's make sure that you master the basics needed. Stuff like visual data exploration, statistics, linear algebra, probability theory and so on. You can also see the file here on [github](https://github.com/suneman/socialdataanalysis2016/blob/master/lectures/Week2.ipynb)
   - Reading: *Data Science from Scratch* Chapter 4-7
-* [Week 3]().
+* [Week 3: Let the data science begin](). This week we'll be getting into the principles of machine learning, while starting to get to know the dataset. The lecture will feature an overview of fundamentals of machine learning (videos), and we'll (_finally_) start working on getting to know the dataset we'll be crunching over the next few weeks.
   - Reading: *Data Science from Scratch* Chapter 9-12
 * [Week 4]().
   - Reading: *Data Science from Scratch* Chapter 14-16
