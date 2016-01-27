@@ -8,7 +8,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 * [Week 1: Introduction](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2016/blob/master/lectures/Week1.ipynb). This week is all about getting started: Installing python, learning about Jupyter notebooks, and making sure that you're a relatively skilled python programmer. You can also see the file here on [github](https://github.com/suneman/socialdataanalysis2016/blob/master/lectures/Week1.ipynb), but the videos won't display properly (note, this file is still being developed).
   - Reading: *Data Science from Scratch* Chapter 1-3
-* [Week 2: Foundations](). We'll be doing a lot of data science in this class, so let's make sure that you master the basics needed. Stuff like visual data exploration, statistics, linear algebra, probability theory and so on.
+* [Week 2: Foundations](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2016/blob/master/lectures/Week2.ipynb). We'll be doing a lot of data science in this class, so let's make sure that you master the basics needed. Stuff like visual data exploration, statistics, linear algebra, probability theory and so on. You can also see the file here on [github](https://github.com/suneman/socialdataanalysis2016/blob/master/lectures/Week2.ipynb)
   - Reading: *Data Science from Scratch* Chapter 4-7
 * [Week 3]().
   - Reading: *Data Science from Scratch* Chapter 9-12
