@@ -12,7 +12,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
   - Reading: *Data Science from Scratch* Chapter 4-7
 * [Week 3: Let the data science begin](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2016/blob/master/lectures/Week3.ipynb). This week we'll be getting into the principles of machine learning, while starting to get to know the dataset. The lecture will feature an overview of fundamentals of machine learning (videos), and we'll (_finally_) start working on getting to know the dataset we'll be crunching over the next few weeks.
   - Reading: *Data Science from Scratch* Chapter 9-12
-* [Week 4: Regression - Linear, Multiple, and Logistic](). Regression models are powerful and highly useful.
+* [Week 4: Regression - Linear, Multiple, and Logistic](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2016/blob/master/lectures/Week4.ipynb). Regression models are powerful and highly useful. We go over the theory behind regression and use regression to capture a notorious criminal mastermind: The Red Baron.
   - Reading: *Data Science from Scratch* Chapter 14-16
 * [Week 5]().
   - Reading: *Data Science from Scratch* Chapter 17,19
