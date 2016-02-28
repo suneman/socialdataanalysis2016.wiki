@@ -27,6 +27,7 @@ _We will be grading your .ipynb file, it should be uploaded via [http://peergrad
 > double check that your file renders correctly once you've uploaded it to [http://peergrade.io/](http://peergrade.io/) (you will be able to do this as part of the upload procedure). Remember that you'll be annoyed to get bad evaluations because no-one could see your plots.
 > 
 
+* Remember that the Notebook should be anonymous, so don't include your name and student ID.
 * To help us navigate the Notebook, it's a good idea to repeat the question you're answering.
 * Try to control the length of your notebook. While grading, we look at how you prioritize material and express yourself clearly and succinctly.
 * Read the text carefully - make sure you understand the question. And make sure that you answer all sub-questions, etc. (It's easy to miss something, so be thorough).
