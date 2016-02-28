@@ -37,7 +37,9 @@ _We will be grading your .ipynb file, it should be uploaded via [http://peergrad
 * Make sure that you use references when they're needed and follow academic standards.
 * Be precise, write in objective language (avoid: "I think ...", "In my opinon...", etc) - if you make an observation, support it with data.
 
-## Project Assignments Overview [WARNING: THE TEXT BELOW WILL BE SIGNIFICANTLY UPDATED FOR 2016]
+## Project Assignments Overview 
+
+[WARNING: THE TEXT BELOW WILL BE SIGNIFICANTLY UPDATED FOR 2016]
 
 The point of the Project Assignments is to try out the skills you've learned in the course on your own dataset. 
 
