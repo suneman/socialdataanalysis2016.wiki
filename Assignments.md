@@ -63,7 +63,7 @@ The idea is that you can create much more complex, dynamic and interactive analy
 
 The report tells us about your considerations in creating the page/app, as well as the technical aspects of the theory you used to analyze, understand, and visualize the data.
 
-### Website/App
+### Website
 
 This part of the assignment is quite free. It can be as simple as an oldfashioned static web-page, and as complicated as you want it to be. Let your creativity run wild (but keep in mind that this is not a coding class - we still care mostly about content and analysis). We will give you feedback on your vision as part of Project Assignment A. You do not need to attach any code. Simply deliver a link to the app + the report.
 
