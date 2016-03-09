@@ -39,8 +39,6 @@ _We will be grading your .ipynb file, it should be uploaded via [http://peergrad
 
 ## Project Assignments Overview 
 
-[WARNING: THE TEXT BELOW WILL BE SIGNIFICANTLY UPDATED FOR 2016]
-
 The point of the Project Assignments is to try out the skills you've learned in the course on your own dataset. We will be working with Open City Data. Here are some examples.
 
 * [New York City](https://nycopendata.socrata.com)
@@ -50,11 +48,11 @@ The point of the Project Assignments is to try out the skills you've learned in 
 * [Helsinki](www.hri.fi/en/)
 * And there are many more awesome data sets out there.
 
-So what can you do with Open data? For inspiration, I recommend you sit down and listen to a podcast to get in the right mindset. It's an interview with Ben Wellington, the author of the site http://iquantny.tumblr.com/
+So what can you do with Open Data? For inspiration, I recommend you sit down and listen to a podcast to get in the right mindset. It's an interview with Ben Wellington, the author of the site http://iquantny.tumblr.com/
 
 > Check out [this podcast](http://datastori.es/66-iquantnyc/) for inspiration. It's 40 minutes, but well worth your time. After listening to this I predict that you'll be brimming with ideas for what to start working on. (Or at least have an idea of where to get started).
 
-### Project Assignment A 
+#### Project Assignment A 
 
 The first part of the final project is a 5 minute movie, which explains the central idea behind your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can steal your ideas (and you can steal ideas from them). The movie must contain the following
 
@@ -73,14 +71,18 @@ But other than that, there are no constraints. And we do appreciate funny/invent
 > Handing in the assignment: Simply upload to [youtube](http://youtube.com/) (the higher the resolution the better) and submit the link to [peergrade](http://peergrade.io/).
 > 
 
-### Project Assignment B
+Note that since Project Assignment A now requires significant data-work, you have 2 weeks to create the video presentation.
+
+#### Project Assignment B
+
+[WARNING: THE TEXT BELOW WILL BE SIGNIFICANTLY UPDATED FOR 2016]
 
 The deliverables for the Final project will be
 
-* A website. Using or displaying an analysis of a dataset. Use this opportunity to choose a dataset that interests you and use the theoretical & visualization tools from the class to understand it!
+* A website. Using or displaying an analysis of a city dataset. Use this opportunity to choose a dataset that interests you and use the theoretical & visualization tools from the class to understand it!
 * An explainer `notebook`.
 
-The idea is that you can create much more complex, dynamic and interactive analysis (and visualizations) on line. So the app/website is a way for you to present your work in a way that everyone can understand it ... including dynamic visualizations, interactive analysis, etc, etc ... that would not work on a piece of paper. The app/website should be self-contained and explain your work; a useful rule of thumb for the level of detail is that your mom should be able to understand the general idea.
+The idea is that you can create much more complex, dynamic and interactive analysis (and visualizations) on line. So the app/website is a way for you to present your work in a way that everyone can understand it ... including dynamic visualizations, interactive analysis, etc, etc ... that would not work on a piece of paper. The app/website should be self-contained and explain your work; a useful rule of thumb for the level of detail _is that your mom should be able to understand the general idea_.
 
 The report tells us about your considerations in creating the page/app, as well as the technical aspects of the theory you used to analyze, understand, and visualize the data.
 
