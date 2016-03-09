@@ -31,7 +31,7 @@ _We will be grading your .ipynb file, it should be uploaded via [http://peergrad
 * To help us navigate the Notebook, it's a good idea to repeat the question you're answering.
 * Try to control the length of your notebook. While grading, we look at how you prioritize material and express yourself clearly and succinctly.
 * Read the text carefully - make sure you understand the question. And make sure that you answer all sub-questions, etc. (It's easy to miss something, so be thorough).
-* Do not make one single program to solve all exercises. Split your code according to the questions
+* Do not solve all exercises in a single code cell. Split your code according to the questions
 * The notebook is designed to contain your code, so _do_ include it. But do keep it short & neat (minimize long outputs, etc)
 * Format your plots properly. Axes must be labeled, make sure there's text explaining the figure, use `%matplotlib inline`, etc.
 * Make sure that you use references when they're needed and follow academic standards.
@@ -41,7 +41,18 @@ _We will be grading your .ipynb file, it should be uploaded via [http://peergrad
 
 [WARNING: THE TEXT BELOW WILL BE SIGNIFICANTLY UPDATED FOR 2016]
 
-The point of the Project Assignments is to try out the skills you've learned in the course on your own dataset. 
+The point of the Project Assignments is to try out the skills you've learned in the course on your own dataset. We will be working with Open City Data. Here are some examples.
+
+* [New York City](https://nycopendata.socrata.com)
+* [San Francisco](https://data.sfgov.org)
+* [Copenhagen](http://data.kk.dk)
+* [Melbourne](https://data.melbourne.vic.gov.au)
+* [Helsinki](www.hri.fi/en/)
+* And there are many more awesome data sets out there.
+
+So what can you do with Open data? I recommend you sit down and listen to this podcast to get in the right mindset. It's an interview with the author of the site http://iquantny.tumblr.com/
+
+> Check out [this podcast](http://datastori.es/66-iquantnyc/) for inspiration.
 
 ### Project Assignment A 
 
