@@ -80,21 +80,25 @@ Note that since Project Assignment A now requires significant data-work, you hav
 The deliverables for the Final project will be
 
 * A website. Using or displaying an analysis of a city dataset. Use this opportunity to choose a dataset that interests you and use the theoretical & visualization tools from the class to understand it!
-* An explainer `notebook`.
+* An explainer Notebook.
 
-The idea is that you can create much more complex, dynamic and interactive analysis (and visualizations) on line. So the app/website is a way for you to present your work in a way that everyone can understand it ... including dynamic visualizations, interactive analysis, etc, etc ... that would not work on a piece of paper. The app/website should be self-contained and explain your work; a useful rule of thumb for the level of detail _is that your mom should be able to understand the general idea_.
+The idea is that you can create much more complex, dynamic and interactive analysis (and visualizations) on line. So the app/website is a way for you to present your work in a way that everyone can understand it ... including dynamic visualizations, interactive analysis, etc, etc ... that would not work on a piece of paper. The website should be self-contained and explain your work; a useful rule of thumb for the level of detail _is that your mom should be able to understand the general idea_.
 
-The report tells us about your considerations in creating the page/app, as well as the technical aspects of the theory you used to analyze, understand, and visualize the data.
+The Notebook tells us about your considerations in creating the website, as well as the technical aspects of the theory you used to analyze, understand, and visualize the data.
 
-### Website
+##### More on the website
 
-This part of the assignment is quite free. It can be as simple as an oldfashioned static web-page, and as complicated as you want it to be. Let your creativity run wild (but keep in mind that this is not a coding class - we still care mostly about content and analysis). We will give you feedback on your vision as part of Project Assignment A. You do not need to attach any code. Simply deliver a link to the app + the report.
+The main point of the website is to present your idea/analyses to the world in a way that showcases your use of what you've learned in class. There are some requirements
 
-For hosting, we recommend using your DTU web-space or a free online service.
+* The page must contain an interactive D3 visualization. Other visualizations (plots from python, etc) are also OK.
+* Your analysis must use of at least 2 out of the machine learning methods we've covered in class: K-nearest neighbors.
+* You must link to the explainer that explains the details of your analysis (including all of the machine learning, the model selection, etc). You can achieve this with a link to an IPython notebook displaying on the nbviewer.
+* Download options for data sets (so the user can play around).
 
-Again: getting your code to run remotely is _not_ required (although nice) - the important thing is to show off your work, so a simple, static html page with visualizations & simple explanations is just fine.
+For hosting, I recommend you use whatever you've already set up for 
 
-### Report
+
+##### More on the explainer notebook
 
 **It must contain four sections** with the following headings & content
 
