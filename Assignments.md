@@ -50,15 +50,23 @@ The point of the Project Assignments is to try out the skills you've learned in 
 * [Helsinki](www.hri.fi/en/)
 * And there are many more awesome data sets out there.
 
-So what can you do with Open data? I recommend you sit down and listen to this podcast to get in the right mindset. It's an interview with the author of the site http://iquantny.tumblr.com/
+So what can you do with Open data? For inspiration, I recommend you sit down and listen to a podcast to get in the right mindset. It's an interview with Ben Wellington, the author of the site http://iquantny.tumblr.com/
 
-> Check out [this podcast](http://datastori.es/66-iquantnyc/) for inspiration.
+> Check out [this podcast](http://datastori.es/66-iquantnyc/) for inspiration. It's 40 minutes, but well worth your time. After listening to this I predict that you'll be brimming with ideas for what to start working on. (Or at least have an idea of where to get started).
 
 ### Project Assignment A 
 
-The first part of the final project is a 5 minute movie, which explains the central idea behind your final project.
+The first part of the final project is a 5 minute movie, which explains the central idea behind your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can steal your ideas (and you can steal ideas from them). The movie must contain the following
 
-The movie will be evaluated on how well it explains the central idea behind your final project (what is it?, why is it interesting?), as well as an outline on the elements you'll need to get to your goal - and the implementation plan. But other than that, there are no constraints. And we do appreciate funny/inventive/beautiful movies, although the academic content is most important. Note that we'll display the movie to the entire class.
+* An explanation of the central idea behind your final project (which city, what is the idea?, why is it interesting?)
+* An outline on the elements you'll need to get to your goal. 
+* The implementation plan. 
+* A walk-through of your preliminary data-analysis, addressing
+  - What is the total size of your data? (MB, number of rows, number of variables, etc)
+  - What are other properties? (What is the date range? Is is it geo-data, then maybe a quick plot of locations?)
+  - Show the fundamental distributions of the data (similar to the work we did on SF crime data for lecture 3)
+
+But other than that, there are no constraints. And we do appreciate funny/inventive/beautiful movies, although the academic content is most important. Note that we'll display the movie to the entire class.
 
 (The maximum length is 5 minutes, but its OK if the movie is shorter.)
 
