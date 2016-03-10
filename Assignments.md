@@ -56,7 +56,7 @@ So what can you do with Open Data? For inspiration, I recommend you sit down and
 
 #### Project Assignment A 
 
-The first part of the final project is a 5 minute movie, which should explain the central idea behind your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can steal your ideas (and you can steal ideas from them). The movie must contain the following
+The first part of the final project is a 5 minute movie, which should explain the central idea/concept that you will investigate in your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can steal your ideas (and you can steal ideas from them). The movie must contain the following
 
 * An explanation of the central idea behind your final project (which city, what is the idea? which datasets do you need to explore the idea?, why is it interesting?)
 * An outline on the elements you'll need to get to your goal. 
@@ -81,12 +81,10 @@ Note that since Project Assignment A now requires significant data-work, you hav
 
 The deliverables for the Final project will be
 
-* A website. Using or displaying an analysis of a city dataset. Use this opportunity to choose a dataset that interests you and use the theoretical & visualization tools from the class to understand it!
-* An explainer Notebook.
+* **A website**. The website should contain your analysis, it should tell the story about the data that you're interested in getting across. The website should not be technical, but rather aim at using visualization and explanation to get your insights across to a non-scientific reader.
+* **An explainer Notebook**. The Notebook should contain all the behind the scenes stuff, details on the dataset, why you've selected these particular visualizations, explanations of your machine learning methodology, etc. You should link to the book from the site. 
 
-The idea is that you can create much more complex, dynamic and interactive analysis (and visualizations) on line. So the app/website is a way for you to present your work in a way that everyone can understand it ... including dynamic visualizations, interactive analysis, etc, etc ... that would not work on a piece of paper. The website should be self-contained and explain your work; a useful rule of thumb for the level of detail _is that your mom should be able to understand the general idea_.
-
-The Notebook tells us about your considerations in creating the website, as well as the technical aspects of the theory you used to analyze, understand, and visualize the data.
+The idea is that you can create much more complex, dynamic and interactive analysis (and visualizations) on line. So the website is a way for you to present your work in a way that everyone can understand it ... including dynamic visualizations, interactive analysis, etc, etc ... that would not work on a piece of paper. The website should be self-contained and explain your work; a useful rule of thumb for the level of detail _is that your mom should be able to understand the general idea_.
 
 ##### More on the website
 
