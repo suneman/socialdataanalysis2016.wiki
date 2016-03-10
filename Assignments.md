@@ -77,23 +77,26 @@ Note that since Project Assignment A now requires significant data-work, you hav
 
 #### Project Assignment B
 
-[WARNING: THE TEXT BELOW WILL BE SIGNIFICANTLY UPDATED FOR 2016]
-
 The deliverables for the Final project will be
 
 * **A website**. The website should contain your analysis, it should tell the story about the data that you're interested in getting across. The website should not be technical, but rather aim at using visualization and explanation to get your insights across to a non-scientific reader.
 * **An explainer Notebook**. The Notebook should contain all the behind the scenes stuff, details on the dataset, why you've selected these particular visualizations, explanations of your machine learning methodology, etc. You should link to the book from the site. 
 
-The idea is that you can create much more complex, dynamic and interactive analysis (and visualizations) on line. So the website is a way for you to present your work in a way that everyone can understand it ... including dynamic visualizations, interactive analysis, etc, etc ... that would not work on a piece of paper. The website should be self-contained and explain your work; a useful rule of thumb for the level of detail _is that your mom should be able to understand the general idea_.
+The idea is that you can create much more complex, dynamic and interactive analysis (and visualizations) on line. So the website is a way for you to present your work in a way that everyone can understand it ... including dynamic visualizations, interactive analysis, etc, etc ... that would not work on a piece of paper.
+
+[WARNING: THE TEXT BELOW WILL BE SIGNIFICANTLY UPDATED FOR 2016]
+
 
 ##### More on the website
 
-The main point of the website is to present your idea/analyses to the world in a way that showcases your use of what you've learned in class. There are some requirements
+The main point of the website is to present your idea/analyses to the world in a way that showcases your use of what you've learned in class. The website should be self-contained and tell the story without the need for the _Explainer Notebook_. The purpose of the notebook is to provide additional details for interested readers. Here are some requirements
 
-* The page must contain an interactive D3 visualization. Other visualizations (plots from python, etc) are also OK.
-* Your analysis must use of at least 2 out of the machine learning methods we've covered in class: K-nearest neighbors.
-* You must link to the explainer that explains the details of your analysis (including all of the machine learning, the model selection, etc). You can achieve this with a link to an IPython notebook displaying on the nbviewer.
-* Download options for data sets (so the user can play around).
+* The page should say clearly what the dataset is and give the reader some idea of its most important properties.
+* The page must contain (at least one) D3 visualization. Interactive visualizations that allows users to explore the data are better! Other visualizations (plots from python, etc) can, of course, also be included.
+* Somewhere in your analysis, you must use least 2 out of the machine learning methods we've covered in class (standard linear regression doesn't count). It is OK to use other machine learning methods as well (or instead).
+* There should be download options for data sets (so the user can play around).
+* You must link to the _Explainer Notebook_ (more details below) that explains the details of your analysis (including all of the machine learning, the model selection, etc). You can achieve this with a link to an IPython notebook displaying on the nbviewer (http://nbviewer.jupyter.org/).
+
 
 For hosting, I recommend you use whatever you've already set up for 
 
