@@ -84,12 +84,9 @@ The deliverables for the Final project will be
 
 The idea is that you can create much more complex, dynamic and interactive analysis (and visualizations) on line. So the website is a way for you to present your work in a way that everyone can understand it ... including dynamic visualizations, interactive analysis, etc, etc ... that would not work on a piece of paper.
 
-[WARNING: THE TEXT BELOW WILL BE SIGNIFICANTLY UPDATED FOR 2016]
-
-
 ##### More on the website
 
-The main point of the website is to present your idea/analyses to the world in a way that showcases your use of what you've learned in class. The website should be self-contained and tell the story without the need for the _Explainer Notebook_. The purpose of the notebook is to provide additional details for interested readers. Here are some requirements
+The main point of the website is to present your idea/analyses to the world in a way that showcases your use of what you've learned in class. The website should be self-contained and tell the story without the need for the _Explainer Notebook_ (the purpose of the notebook is to provide additional details for interested readers). Here are some requirements
 
 * The page should say clearly what the dataset is and give the reader some idea of its most important properties.
 * The page must contain (at least one) D3 visualization. Interactive visualizations that allows users to explore the data are better! Other visualizations (plots from python, etc) can, of course, also be included.
@@ -97,18 +94,29 @@ The main point of the website is to present your idea/analyses to the world in a
 * There should be download options for data sets (so the user can play around).
 * You must link to the _Explainer Notebook_ (more details below) that explains the details of your analysis (including all of the machine learning, the model selection, etc). You can achieve this with a link to an IPython notebook displaying on the nbviewer (http://nbviewer.jupyter.org/).
 
-
-For hosting, I recommend you use whatever you've already set up for 
-
+For hosting, I recommend you use whatever you've already set up during the exercises.
 
 ##### More on the explainer notebook
 
-**It must contain four sections** with the following headings & content
+The notebook should contain your analysis code be structured as follows
 
-* **Motivation**. What is your dataset? Why did you choose that one? What is your goal for the end user's experience? 
-* **Theory**. Which theoretical tools did you use? 
-* **Implementation**. How did you go about implementing your idea? Which practical tools did you use?
-* **Discussion**. Think critically about your creation: what is good?, what is bad?, what is still missing, why? Pay special attention to an analysis of aspects that did not go as expected, failed attempts, etc.
+* Motivation 
+  - What is your dataset? 
+  - Why did you choose this/these particular dataset(s)? 
+  - What was your goal for the end user's experience? 
+* Basic stats. Let's understand the dataset better
+  - Write about your choices in data cleaning and preprocessing
+  - Write a short section that discusses the dataset stats
+* Theory. Which theoretical tools did you use? 
+  - Describe which machine learning tools you use and why the tools you've chosen are right for the problem you're solving. 
+  - Talk about your model selection. How did you split the data in to test/training. Did you use cross validation?
+  - Explain the model performance. How did you measure it? Are your results what you expected?
+* Visualizations
+  - Explain the visualizations you've chosen. 
+  - Why are they right for the story you want to tell?
+* Discussion. Think critically about your creation 
+  - What went well?, 
+  - What is still missing? What could be improved?, Why? 
 
-Report format:
+Some additional notes:
 * Make sure that you use references when they're needed and follow academic standards.
