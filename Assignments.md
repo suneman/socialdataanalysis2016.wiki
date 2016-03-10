@@ -92,7 +92,7 @@ The main point of the website is to present your idea/analyses to the world in a
 * The page must contain (at least one) D3 visualization. Interactive visualizations that allows users to explore the data are better! Other visualizations (plots from python, etc) can, of course, also be included.
 * Somewhere in your analysis, you must use least 2 out of the machine learning methods we've covered in class (standard linear regression doesn't count). It is OK to use other machine learning methods as well (or instead).
 * There should be download options for data sets (so the user can play around).
-* You must link to the _Explainer Notebook_ (more details below) that explains the details of your analysis (including all of the machine learning, the model selection, etc). You can achieve this with a link to an IPython notebook displaying on the nbviewer (http://nbviewer.jupyter.org/).
+* You must link to the _Explainer Notebook_ (more details below) that explains the details of your analysis (including all of the machine learning, the model selection, etc). You can achieve this with a link to an IPython notebook displaying on the [nbviewer](http://nbviewer.jupyter.org/).
 
 For hosting, I recommend you use whatever you've already set up during the exercises.
 
