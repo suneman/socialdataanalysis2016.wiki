@@ -52,23 +52,25 @@ So what can you do with Open Data? For inspiration, I recommend you sit down and
 
 > Check out [this podcast](http://datastori.es/66-iquantnyc/) for inspiration. It's 40 minutes, but well worth your time. After listening to this I predict that you'll be brimming with ideas for what to start working on. (Or at least have an idea of where to get started).
 
+**Summary**: The overall idea is to take a deep dive into some aspect of a city dataset and try to understand that data using the tools you've learned in this class. Once you understand the data, you should tell the story of what you've found on your own website using D3 visualizations (and whichever other tools you need).
+
 #### Project Assignment A 
 
-The first part of the final project is a 5 minute movie, which explains the central idea behind your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can steal your ideas (and you can steal ideas from them). The movie must contain the following
+The first part of the final project is a 5 minute movie, which should explain the central idea behind your final project. You're making the movie so that the TAs and I can give you feedback, and so that other groups can steal your ideas (and you can steal ideas from them). The movie must contain the following
 
-* An explanation of the central idea behind your final project (which city, what is the idea?, why is it interesting?)
+* An explanation of the central idea behind your final project (which city, what is the idea? which datasets do you need to explore the idea?, why is it interesting?)
 * An outline on the elements you'll need to get to your goal. 
 * The implementation plan. 
 * A walk-through of your preliminary data-analysis, addressing
   - What is the total size of your data? (MB, number of rows, number of variables, etc)
-  - What are other properties? (What is the date range? Is is it geo-data, then maybe a quick plot of locations?)
+  - What are other properties? (What is the date range? Is is it geo-data?, then a quick plot of locations, etc.)
   - Show the fundamental distributions of the data (similar to the work we did on SF crime data for lecture 3)
 
 But other than that, there are no constraints. And we do appreciate funny/inventive/beautiful movies, although the academic content is most important. Note that we'll display the movie to the entire class.
 
 (The maximum length is 5 minutes, but its OK if the movie is shorter.)
 
-> Handing in the assignment: Simply upload to [youtube](http://youtube.com/) (the higher the resolution the better) and submit the link to [peergrade](http://peergrade.io/).
+> Handing in the assignment: Simply upload your video to [youtube](http://youtube.com/) (the higher the resolution the better) and submit the link to [peergrade](http://peergrade.io/).
 > 
 
 Note that since Project Assignment A now requires significant data-work, you have 2 weeks to create the video presentation.
