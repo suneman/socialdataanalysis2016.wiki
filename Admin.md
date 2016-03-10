@@ -1,3 +1,3 @@
 Here is the course overview  
 
-![Course Overview](https://dl.dropboxusercontent.com/u/153071/teaching/02805_2015/course_overview.png)
+![Course Overview](https://raw.githubusercontent.com/suneman/socialdataanalysis2016/master/files/course_overview.png)
