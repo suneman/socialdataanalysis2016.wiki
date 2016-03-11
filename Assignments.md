@@ -115,23 +115,23 @@ For hosting, I recommend you use whatever you've already set up during the exerc
 
 ##### More on the explainer notebook
 
-The notebook should contain your analysis code be structured as follows
+The notebook should contain your analysis and code. Please structure it into the following 5 sections
 
-* Motivation 
+1. Motivation 
   - What is your dataset? 
   - Why did you choose this/these particular dataset(s)? 
   - What was your goal for the end user's experience? 
-* Basic stats. Let's understand the dataset better
+2. Basic stats. Let's understand the dataset better
   - Write about your choices in data cleaning and preprocessing
   - Write a short section that discusses the dataset stats (here you can recycle the work you did for Project Assignment A)
-* Theory. Which theoretical tools did you use? 
+3. Theory. Which theoretical tools did you use? 
   - Describe which machine learning tools you use and why the tools you've chosen are right for the problem you're solving. 
   - Talk about your model selection. How did you split the data in to test/training. Did you use cross validation?
   - Explain the model performance. How did you measure it? Are your results what you expected?
-* Visualizations
+4. Visualizations
   - Explain the visualizations you've chosen. 
   - Why are they right for the story you want to tell?
-* Discussion. Think critically about your creation 
+5. Discussion. Think critically about your creation 
   - What went well?, 
   - What is still missing? What could be improved?, Why? 
 
