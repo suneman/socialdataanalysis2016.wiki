@@ -22,7 +22,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
   - Reading: *Data Science from Scratch* Chapter 17,19
 * [Week 6: Data Visualization Part I](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2016/blob/master/lectures/Week6.ipynb). Ok, so we're changing direction today and focusing our attention on visualization. There are two important parts of today's lecture. In the first part, we address the theory of visualization with a video lecture that introduces the fundamental ideas. In the second part, we get started on learning `D3.js`. D3 requires you to learn a new programming language (javascript) so we'll take it slow. But the good news is that D3 is amazing, and if you're ever going to apply for a job working with data outside of DTU, knowing D3 will give you an strong advantage over all other applicants.
   - Reading: *Interactive Data Visualization* Chapter 1-5
-* [Week 7]().
+* [Week 7: Data Visualization Part II](http://nbviewer.ipython.org/github/suneman/socialdataanalysis2016/blob/master/lectures/Week7.ipynb). It's all about more D3. This time we'll be visualizing data from SFPD and learning more about the anatomy of a visualization.
   - Reading: *Interactive Data Visualization* Chapter 6-9
 * [Week 8]().
   - Reading: *Interactive Data Visualization* Chapter 10-12
