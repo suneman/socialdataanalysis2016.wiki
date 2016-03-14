@@ -101,12 +101,12 @@ The deliverables for the Final project will be
 
 The idea is that you can create much more complex, dynamic and interactive analysis (and visualizations) on line. So the website is a way for you to present your work in a way that everyone can understand it ... including dynamic visualizations, interactive analysis, etc, etc ... that would not work on a piece of paper.
 
-##### More on the website
+##### More about the website
 
 The main point of the website is to present your idea/analyses to the world in a way that showcases your use of what you've learned in class. The website should be self-contained and tell the story without the need for the _Explainer Notebook_ (the purpose of the notebook is to provide additional details for interested readers). Here are some requirements
 
 * The page should say clearly what the dataset is and give the reader some idea of its most important properties.
-* The page must contain (at least one) D3 visualization (and not the barchart/scatter plot from the book - consider something interesting from [this official page of cool examples](https://github.com/mbostock/d3/wiki/Gallery)). Interactive visualizations that allows users to explore the data are better! Other visualizations (plots from python, etc) can, of course, also be included.
+* The page must contain (at least one) D3 visualization (and not the barchart/scatter plot from the book - consider something interesting from Chapter 11-12 or [this official page of cool examples](https://github.com/mbostock/d3/wiki/Gallery)). Interactive visualizations that allows users to explore the data are better! Other visualizations (plots from python, etc) can, of course, also be included.
 * Somewhere in your analysis, you must use least 2 out of the machine learning methods we've covered in class (standard linear regression doesn't count). It is OK to use other machine learning methods as well (or instead).
 * There should be download options for data sets (so the user can play around).
 * You must link to the _Explainer Notebook_ (more details below) that explains the details of your analysis (including all of the machine learning, the model selection, etc). You can achieve this with a link to an IPython notebook displaying on the [nbviewer](http://nbviewer.jupyter.org/).
