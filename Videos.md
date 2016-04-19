@@ -20,4 +20,12 @@ This page is simply a list of all the videos handed in for Project Assignment fo
 * https://www.youtube.com/watch?v=dB-cRk3fIg0
 * https://www.youtube.com/watch?v=b2qB7OoITx4
 * https://www.youtube.com/watch?v=a2rHKOu7FJg
+* https://www.youtube.com/watch?v=O1ChliXCsOY
+* https://www.youtube.com/watch?v=afEaCBtWkq8
+* https://www.youtube.com/watch?v=afEaCBtWkq8
+* https://vimeo.com/163220431
+* https://www.youtube.com/watch?v=F-JX3CsViDo
+* https://www.youtube.com/watch?v=YcCEpFI0zbY
+* https://www.youtube.com/watch?v=j2_Qovt5yL0
+* https://www.youtube.com/watch?v=_CqXIqvYAhY
 * 
