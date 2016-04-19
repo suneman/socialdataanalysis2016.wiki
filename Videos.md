@@ -1,4 +1,4 @@
-This page is simply a list of all the videos handed in for Project Assignment for your viewing & datasharing pleasure.
+This page is simply a list of all the videos handed in for Project Assignment for your viewing & datasharing pleasure. The videos are in no particular order.
 
 * https://www.youtube.com/watch?v=DjtE4NblAKI
 * https://www.youtube.com/watch?v=-7VhCD6bRho
@@ -28,4 +28,7 @@ This page is simply a list of all the videos handed in for Project Assignment fo
 * https://www.youtube.com/watch?v=YcCEpFI0zbY
 * https://www.youtube.com/watch?v=j2_Qovt5yL0
 * https://www.youtube.com/watch?v=_CqXIqvYAhY
-* 
+* https://www.youtube.com/watch?v=AMkh5bjWbow
+* https://www.youtube.com/watch?v=rP9CT2yBxvE
+* https://www.youtube.com/watch?v=OyGXY0jgoXY
+* https://www.youtube.com/watch?v=cHxpqxKcMjQ
